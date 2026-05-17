@@ -1,0 +1,31 @@
+{
+  "name": "serving-friends",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "npm run lint && npm run build"
+  },
+  "keywords": [
+    "nextjs",
+    "nonprofit",
+    "food-assistance",
+    "community-support"
+  ],
+  "author": "Serving Friends",
+  "license": "UNLICENSED",
+  "description": "Serving Friends nonprofit draft site with Tally-powered outreach forms",
+  "dependencies": {
+    "@vercel/analytics": "^1.6.1",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.6"
+  }
+}
