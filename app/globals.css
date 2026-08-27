@@ -581,10 +581,10 @@ body {
 
 .sf-form-overlay {
   position: absolute;
-  bottom: 80px;
-  right: 0;
-  width: 30%;
-  height: 30%;
+  right: 8px;
+  bottom: 40px;
+  width: 185px;
+  height: 48px;
   z-index: 9999;
   background: #ffffff;
   border-radius: 8px;
@@ -663,9 +663,7 @@ body {
   }
 
   .sf-form-overlay {
-    width: 15%;
-    height: 15%;
-    bottom: 70px;
+    bottom: 15px;
   }
 
   .sf-slideshow-controls {
@@ -685,6 +683,12 @@ body {
 
   .sf-modal-header > div {
     min-width: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .sf-form-overlay {
+    display: none;
   }
 }
 
